@@ -44,7 +44,7 @@ If something isn't on the server yet, you can request it in Seerr!
 1. Open **[http://requests.twu.io](http://requests.twu.io)** in a browser and sign in with your Jellyfin username and password.
 2. Search for the title and click **Request**. For a show, pick the seasons you want.
 
-- I approve each request manually for now. You'll get an email once the title is available.
+- Requests are approved automatically. You'll get an email once the title is available.
 - A title marked **Available** is already on the server.
 
 ## If something doesn't work
