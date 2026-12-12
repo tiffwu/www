@@ -48,6 +48,7 @@
     panel.setAttribute('role', 'tabpanel');
     panel.setAttribute('aria-labelledby', button.id);
     for (var c = 1; c < cells.length; c++) {
+      if (!cells[c].textContent.trim()) continue; // an empty cell gets no label
       var p = document.createElement('p');
       var label = document.createElement('span');
       label.className = 'label';
