@@ -12,7 +12,7 @@ I'll send:
 
 On every device you want to stream from, you'll need to do two things:
 - Install Tailscale and log in. This allows your device to connect to the server.
-- Install a streaming app to watch media. You'll log in with the server address **[http://media.twu.io](http://media.twu.io)** and your Jellyfin username and password.
+- Install a streaming app to watch media.
 
 ## 1. Set up Tailscale
 
@@ -25,7 +25,7 @@ On each device:
 1. Install **Tailscale** (see table below). Open it, log in with the same account you used above, and connect.
 2. Install the streaming app (see table below).
 3. Add the server **[http://media.twu.io](http://media.twu.io)**.
-4. Sign in with your Jellyfin username.
+4. Sign in with your Jellyfin username and password.
 
 **Important: Tailscale MUST be connected on the device for anything to work!**
 
@@ -33,7 +33,7 @@ On each device:
 |---|---|---|---|
 | iPad or iPhone | [App Store](https://apps.apple.com/us/app/tailscale/id1470499037) | Turn on **VPN On Demand** in Tailscale's settings. | **[Zuno](https://apps.apple.com/us/app/zuno-media-player/id6759619793)** (offline downloads require subscription) or **[Streamyfin](https://apps.apple.com/us/app/streamyfin/id6593660679)** (free) |
 | Google TV | [Google Play](https://play.google.com/store/apps/details?id=com.tailscale.ipn) | | **[Wholphin](https://play.google.com/store/apps/details?id=com.github.damontecres.wholphin)** (free) |
-| Apple TV | [App Store](https://apps.apple.com/us/app/tailscale/id1470499037) | | **[Zuno](https://apps.apple.com/us/app/zuno-media-player/id6759619793)** or **[Neptune](https://apps.apple.com/us/app/neptune-media-player/id6756797773)** |
+| Apple TV | [App Store](https://apps.apple.com/us/app/tailscale/id1470499037) | | **[Neptune](https://apps.apple.com/us/app/neptune-media-player/id6756797773)** or **[Zuno](https://apps.apple.com/us/app/zuno-media-player/id6759619793)**  |
 | Mac | [Mac App Store](https://apps.apple.com/us/app/tailscale/id1475387142) | Turn on **Launch at login** in Tailscale's settings. | **[Plezy](https://apps.apple.com/us/app/plezy/id6754315964)** (paid) or go to **[http://media.twu.io](http://media.twu.io)** in your browser  |
 
 ## 3. Request a movie or show
