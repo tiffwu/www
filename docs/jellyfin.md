@@ -12,8 +12,8 @@ I'll send:
 - your **Jellyfin username** (password left blank to start)
 
 On every device you want to stream from, you'll need to do two things:
-- Install Tailscale and log in. This allows your device to connect to the server.
-- Install a streaming app to watch media.
+- Install Tailscale and connect. This allows your device to connect to the server.
+- Install a streaming app to watch media on the server.
 
 ## 1. Set up Tailscale
 
@@ -30,7 +30,7 @@ On each device:
 
 **Important: Tailscale MUST be connected on the device for anything to work!**
 
-| Device | Tailscale | Keeping Tailscale connected | Streaming app |
+| Device | Tailscale app | Keeping Tailscale connected | Streaming app |
 |---|---|---|---|
 | iPad or iPhone | [App Store](https://apps.apple.com/us/app/tailscale/id1470499037) | Turn on **VPN On Demand** in Tailscale's settings. | **[Zuno](https://apps.apple.com/us/app/zuno-media-player/id6759619793)** (offline downloads require subscription) or **[Streamyfin](https://apps.apple.com/us/app/streamyfin/id6593660679)** (free) |
 | Google TV | [Google Play](https://play.google.com/store/apps/details?id=com.tailscale.ipn) | | **[Wholphin](https://play.google.com/store/apps/details?id=com.github.damontecres.wholphin)** (free) |
