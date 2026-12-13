@@ -74,6 +74,8 @@
   });
 
   select(0);
-  table.parentNode.insertBefore(tabs, table.nextSibling);
+  // After guide.js's wrapper, if there is one, so hiding the table doesn't hide the tabs.
+  var anchor = table.closest('.table-wrap') || table;
+  anchor.parentNode.insertBefore(tabs, anchor.nextSibling);
   main.classList.add('has-tabs');
 })();

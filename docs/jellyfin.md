@@ -1,6 +1,7 @@
 ---
 layout: page
-page_class: devices
+page_class: devices guide
+stylesheet: jellyfin.css
 title: Connecting to Tiff's Jellyfin media server
 ---
 
