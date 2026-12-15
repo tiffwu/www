@@ -44,7 +44,7 @@ If something isn't on the server yet, you can ask for it on the request site.
 
 1. Make sure Tailscale is on.
 2. Open **[http://requests.twu.io](http://requests.twu.io)** in a browser and sign in with your Jellyfin username and password.
-3. Search for the title and click **Request**. For a show, pick the seasons you want.
+3. Search for the title and click **Request**.
 
 ## Set your Jellyfin password (optional)
 
