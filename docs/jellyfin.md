@@ -41,7 +41,7 @@ Important: Tailscale has to be on for anything to work. If nothing loads, open T
 
 ## 3. Request a movie or show
 
-If something isn't on the server yet, you can ask for it on the request site.
+If something isn't on the server yet, you can request it.
 
 1. Make sure Tailscale is on.
 2. Open **[http://requests.twu.io](http://requests.twu.io)** in a browser and sign in with your Jellyfin username and password.
