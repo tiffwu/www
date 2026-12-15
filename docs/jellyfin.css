@@ -420,6 +420,8 @@ td a:has(> img) img,
   --fade-end: 0px;
   display: flex;
   flex-wrap: nowrap;
+  /* Pulled left by the tabs' padding, so the first label lines up with the text and only its underline sticks out. */
+  margin-left: -12px;
   overflow-x: auto;
   overflow-y: hidden;
   -webkit-overflow-scrolling: touch;
