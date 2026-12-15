@@ -23,9 +23,7 @@ I'll send:
 ## 2. Set up each device
 
 On each device you want to watch on:
-1. Install **Tailscale** (see the table below) and open it.
-   - Accept its prompts to add a VPN configuration and to allow notifications. The notifications tell you when you need to sign in again.
-   - Sign in with the same Tailscale account. On a TV, Tailscale shows a QR code: scan it with your phone and sign in there.
+1. Install **Tailscale** (see the table below) and open it. Sign in with the same Tailscale account you used above.
 2. Turn Tailscale on. It should say **Connected**, and `t-mini` should be in its list of devices. On an iPhone or iPad, a small **VPN** icon also appears at the top of the screen.
 3. Install the streaming app (see the table below).
 4. When the app asks for a server address, type exactly **[http://media.twu.io](http://media.twu.io)**. Keep `http`, not `https`.
