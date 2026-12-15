@@ -81,14 +81,14 @@ body {
 }
 
 .eyebrow {
-  margin: 0 0 10px;
+  margin: 0 0 8px;
   font-size: 14px;
   font-weight: 600;
   color: var(--accent);
 }
 
 .intro h1 {
-  margin: 0 0 20px;
+  margin: 0 0 16px;
   font-size: clamp(30px, 4.5vw, 38px);
   font-weight: 700;
   line-height: 1.15;
@@ -104,7 +104,7 @@ body {
 /* --- Steps: a timeline of numbered circles joined by a line ---------------------------- */
 .step {
   position: relative;
-  padding: 0 0 36px 52px;
+  padding: 0 0 40px 52px;
 }
 
 .step::before {
@@ -144,7 +144,7 @@ h2 {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 10px;
+  gap: 8px;
   margin: 0 0 12px;
   min-height: 32px;
   font-size: 20px;
@@ -166,7 +166,6 @@ h2 {
 
 /* Troubleshooting: after the steps, set apart by a rule. */
 .aside {
-  margin-top: 12px;
   padding-top: 32px;
   border-top: 1px solid var(--border);
 }
@@ -177,18 +176,20 @@ h2 {
 }
 
 /* --- Text ------------------------------------------------------------------------- */
+/* Vertical spacing uses one 4/8 px scale, larger as the gap ranks higher: 4 between list items, 12 under a
+   heading, 16 between paragraphs, 24 around blocks (callout, table, tabs), 40 between sections. */
 p {
-  margin: 0 0 14px;
+  margin: 0 0 16px;
 }
 
 ul,
 ol {
-  margin: 0 0 14px;
+  margin: 0 0 16px;
   padding-left: 22px;
 }
 
 li {
-  margin: 6px 0;
+  margin: 4px 0;
   padding-left: 2px;
 }
 
@@ -228,8 +229,8 @@ code {
 /* "Important: …" */
 .callout {
   position: relative;
-  margin: 20px 0;
-  padding: 14px 16px 14px 46px;
+  margin: 24px 0;
+  padding: 12px 16px 12px 46px;
   border-radius: 8px;
   color: var(--warn-text);
   background: var(--warn-bg);
@@ -239,7 +240,7 @@ code {
   content: "!";
   position: absolute;
   left: 16px;
-  top: 17px;
+  top: 16px;
   display: grid;
   place-items: center;
   width: 18px;
@@ -258,7 +259,7 @@ code {
 
 /* --- Device table ----------------------------------------------------------------- */
 .table-wrap {
-  margin: 20px 0 4px;
+  margin: 24px 0 0;
   overflow-x: auto;
   border: 1px solid var(--border);
   border-radius: 8px;
@@ -275,7 +276,7 @@ th,
 td {
   text-align: left;
   vertical-align: top;
-  padding: 11px 14px;
+  padding: 12px 16px;
   border-bottom: 1px solid var(--border);
   min-width: 120px;
 }
@@ -305,7 +306,7 @@ td a:has(> img),
   align-items: center;
   gap: 4px;
   min-width: 88px;
-  margin: 6px 12px 8px 0;
+  margin: 4px 16px 4px 0;
   vertical-align: top;
   font-size: 13px;
   font-weight: 500;
@@ -331,11 +332,11 @@ td a:has(> img) img,
    while the name stays centred under the icon. Tiles sit a little below their heading. */
 .device-panel a:has(> img) {
   min-width: 0;
-  margin: 0 20px 8px 0;
+  margin: 0 16px 8px 0;
 }
 
 .device-panel p:has(> a > img) .label {
-  margin-bottom: 10px;
+  margin-bottom: 8px;
 }
 
 /* --- On this page (wide screens) ----------------------------------------------------- */
@@ -354,7 +355,7 @@ td a:has(> img) img,
 }
 
 .toc-title {
-  margin: 0 0 10px;
+  margin: 0 0 8px;
   font-size: 13px;
   font-weight: 600;
   color: var(--text);
@@ -397,7 +398,7 @@ td a:has(> img) img,
 /* --- Device tabs (phones) ----------------------------------------------------------- */
 .device-tabs {
   display: none;
-  margin: 20px 0 4px;
+  margin: 24px 0 0;
 }
 
 /* Underlined tabs on one line that scroll sideways. tabs.js adds fade-start and fade-end while there's more
@@ -456,12 +457,12 @@ td a:has(> img) img,
 }
 
 .device-panel p {
-  margin: 0 0 14px;
+  margin: 0 0 16px;
 }
 
 .device-panel .label {
   display: block;
-  margin-bottom: 2px;
+  margin-bottom: 4px;
   font-size: 13px;
   font-weight: 500;
   color: var(--muted);
@@ -470,11 +471,11 @@ td a:has(> img) img,
 /* --- Small screens ------------------------------------------------------------------ */
 @media (max-width: 600px) {
   .page {
-    padding: 32px 18px 64px;
+    padding: 32px 20px 64px;
   }
 
   .step {
-    padding-left: 44px;
+    padding: 0 0 32px 44px;
   }
 
   .step-num {
