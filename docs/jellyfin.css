@@ -327,12 +327,11 @@ td a:has(> img) img,
   border-radius: 14px;
 }
 
-/* In the phone tabs, the tiles line up with the text's left edge, and sit a little below their heading. */
+/* In the phone tabs, each tile is only as wide as its icon or name, so it lines up with the text's left edge
+   while the name stays centred under the icon. Tiles sit a little below their heading. */
 .device-panel a:has(> img) {
-  align-items: flex-start;
   min-width: 0;
   margin: 0 20px 8px 0;
-  text-align: left;
 }
 
 .device-panel p:has(> a > img) .label {
