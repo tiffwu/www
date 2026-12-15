@@ -304,8 +304,8 @@ td a:has(> img),
   flex-direction: column;
   align-items: center;
   gap: 4px;
-  min-width: 76px;
-  margin: 2px 12px 8px 0;
+  min-width: 88px;
+  margin: 6px 12px 8px 0;
   vertical-align: top;
   font-size: 13px;
   font-weight: 500;
@@ -322,9 +322,21 @@ td a:has(> img) br,
 td a:has(> img) img,
 .device-panel a:has(> img) img {
   display: block;
-  width: 48px;
-  height: 48px;
-  border-radius: 11px;
+  width: 64px;
+  height: 64px;
+  border-radius: 14px;
+}
+
+/* In the phone tabs, the tiles line up with the text's left edge, and sit a little below their heading. */
+.device-panel a:has(> img) {
+  align-items: flex-start;
+  min-width: 0;
+  margin: 0 20px 8px 0;
+  text-align: left;
+}
+
+.device-panel p:has(> a > img) .label {
+  margin-bottom: 10px;
 }
 
 /* --- On this page (wide screens) ----------------------------------------------------- */
