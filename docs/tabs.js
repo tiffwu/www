@@ -28,6 +28,24 @@
     });
   }
 
+  // The tab bar scrolls sideways. Each edge fades while there's more to scroll that way.
+  function updateFades() {
+    var max = list.scrollWidth - list.clientWidth;
+    list.classList.toggle('fade-start', list.scrollLeft > 1);
+    list.classList.toggle('fade-end', list.scrollLeft < max - 1);
+  }
+
+  // Scrolls a chosen tab fully into view, clear of the faded edges.
+  function reveal(button) {
+    var pad = 32;
+    var left = button.offsetLeft - list.offsetLeft;
+    var right = left + button.offsetWidth;
+    if (left - pad < list.scrollLeft) list.scrollTo({ left: left - pad, behavior: 'smooth' });
+    else if (right + pad > list.scrollLeft + list.clientWidth) {
+      list.scrollTo({ left: right + pad - list.clientWidth, behavior: 'smooth' });
+    }
+  }
+
   Array.prototype.forEach.call(rows, function (row, i) {
     var cells = row.querySelectorAll('td');
 
@@ -38,7 +56,7 @@
     button.setAttribute('role', 'tab');
     button.setAttribute('aria-controls', 'device-panel-' + i);
     button.textContent = cells[0].textContent.trim();
-    button.addEventListener('click', function () { select(i); });
+    button.addEventListener('click', function () { select(i); reveal(button); });
     list.appendChild(button);
     buttons.push(button);
 
@@ -70,6 +88,7 @@
     next = (next + buttons.length) % buttons.length;
     select(next);
     buttons[next].focus();
+    reveal(buttons[next]);
     e.preventDefault();
   });
 
@@ -78,4 +97,8 @@
   var anchor = table.closest('.table-wrap') || table;
   anchor.parentNode.insertBefore(tabs, anchor.nextSibling);
   main.classList.add('has-tabs');
+
+  list.addEventListener('scroll', updateFades, { passive: true });
+  window.addEventListener('resize', updateFades);
+  updateFades();
 })();
