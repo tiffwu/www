@@ -313,6 +313,13 @@ td a:has(> img),
   line-height: 1.3;
   text-align: center;
   text-decoration: none;
+  color: var(--body);
+}
+
+/* App names stay the text colour; hovering underlines them, as with other links. */
+td a:has(> img):hover,
+.device-panel a:has(> img):hover {
+  color: var(--body);
 }
 
 td a:has(> img) br,
