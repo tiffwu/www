@@ -1,6 +1,6 @@
 /* The Jellyfin guide (jellyfin.md), in a clean documentation style. Stands alone: it doesn't load
    styles.css or page.css. guide.js adds the intro, the step timeline, the callout and "On this page";
-   tabs.js adds the device tabs on phones. */
+   tabs.js turns the device table into tabs. */
 
 :root {
   --bg: #ffffff;
@@ -328,7 +328,7 @@ td a:has(> img) img,
   border-radius: 14px;
 }
 
-/* In the phone tabs, each tile is only as wide as its icon or name, so it lines up with the text's left edge
+/* In the tabs, each tile is only as wide as its icon or name, so it lines up with the text's left edge
    while the name stays centred under the icon. Tiles sit a little below their heading. */
 .device-panel a:has(> img) {
   min-width: 0;
@@ -395,9 +395,13 @@ td a:has(> img) img,
   color: var(--accent);
 }
 
-/* --- Device tabs (phones) ----------------------------------------------------------- */
-.device-tabs {
+/* --- Device tabs ------------------------------------------------------------------ */
+/* On every screen size. The table stays in the page for when tabs.js doesn't run. */
+.devices.has-tabs .table-wrap {
   display: none;
+}
+
+.device-tabs {
   margin: 24px 0 0;
 }
 
@@ -492,13 +496,5 @@ td a:has(> img) img,
   h2 {
     min-height: 28px;
     font-size: 18px;
-  }
-
-  .devices.has-tabs .table-wrap {
-    display: none;
-  }
-
-  .devices.has-tabs .device-tabs {
-    display: block;
   }
 }
