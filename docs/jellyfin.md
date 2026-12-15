@@ -24,7 +24,7 @@ I'll send:
 
 On each device you want to watch on:
 1. Install **Tailscale** (see the table below) and open it. Sign in with the same Tailscale account you used above.
-2. Turn Tailscale on. It should say **Connected**, and `t-mini` should be in its list of devices. On an iPhone or iPad, a small **VPN** icon also appears at the top of the screen.
+2. Turn Tailscale on. It should say **Connected**, and `t-mini` should be in its list of devices.
 3. Install the streaming app (see the table below).
 4. When the app asks for a server address, type exactly **[http://media.twu.io](http://media.twu.io)**. Keep `http`, not `https`.
 5. Sign in with your Jellyfin username, and leave the password empty until you set one ([below](#set-your-jellyfin-password-optional)).
