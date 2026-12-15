@@ -420,8 +420,8 @@ td a:has(> img) img,
   --fade-end: 0px;
   display: flex;
   flex-wrap: nowrap;
-  /* Pulled left by the tabs' padding, so the first label lines up with the text and only its underline sticks out. */
-  margin-left: -12px;
+  /* Each underline is about the width of its label, with gaps between tabs, so the bar starts flush with the text. */
+  column-gap: 24px;
   overflow-x: auto;
   overflow-y: hidden;
   -webkit-overflow-scrolling: touch;
@@ -448,7 +448,7 @@ td a:has(> img) img,
 .device-tab {
   flex: none;
   white-space: nowrap;
-  padding: 8px 12px;
+  padding: 8px 2px;
   border: none;
   border-bottom: 2px solid transparent;
   font: inherit;
