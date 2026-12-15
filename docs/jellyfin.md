@@ -23,7 +23,9 @@ I'll send:
 ## 2. Set up each device
 
 On each device you want to watch on:
-1. Install **Tailscale** (see the table below). Open it and sign in with the same Tailscale account.
+1. Install **Tailscale** (see the table below) and open it.
+   - Accept its prompts to add a VPN configuration and to allow notifications. The notifications tell you when you need to sign in again.
+   - Sign in with the same Tailscale account. On a TV, Tailscale shows a QR code: scan it with your phone and sign in there.
 2. Turn Tailscale on. It should say **Connected**, and `t-mini` should be in its list of devices. On an iPhone or iPad, a small **VPN** icon also appears at the top of the screen.
 3. Install the streaming app (see the table below).
 4. When the app asks for a server address, type exactly **[http://media.twu.io](http://media.twu.io)**. Keep `http`, not `https`.
@@ -34,6 +36,7 @@ Important: Tailscale has to be on for anything to work. If nothing loads, open T
 | Device | Tailscale app | Keeping Tailscale on | Streaming app |
 |---|---|---|---|
 | iPad or iPhone | <a href="https://apps.apple.com/us/app/tailscale/id1470499037"><img src="https://twu.io/icons/tailscale.png" alt="" width="64" height="64"><br>Tailscale</a> | In Tailscale's settings, turn on **VPN On Demand**. Tailscale then turns itself on whenever you need it. | <a href="https://apps.apple.com/us/app/zuno-media-player/id6759619793"><img src="https://twu.io/icons/zuno.png" alt="" width="64" height="64"><br>Zuno</a> <a href="https://apps.apple.com/us/app/streamyfin/id6593660679"><img src="https://twu.io/icons/streamyfin.png" alt="" width="64" height="64"><br>Streamyfin</a> |
+| Android phone or tablet | <a href="https://play.google.com/store/apps/details?id=com.tailscale.ipn"><img src="https://twu.io/icons/tailscale.png" alt="" width="64" height="64"><br>Tailscale</a> | Open your phone's Settings and search for **VPN**. Tap the gear next to Tailscale and turn on **Always-on VPN**, so Tailscale stays on. Leave **Block connections without VPN** off. | <a href="https://play.google.com/store/apps/details?id=dev.jdtech.jellyfin"><img src="https://twu.io/icons/findroid.png" alt="" width="64" height="64"><br>Findroid</a> <a href="https://play.google.com/store/apps/details?id=com.fredrikburmester.streamyfin"><img src="https://twu.io/icons/streamyfin.png" alt="" width="64" height="64"><br>Streamyfin</a> |
 | Google TV | <a href="https://play.google.com/store/apps/details?id=com.tailscale.ipn"><img src="https://twu.io/icons/tailscale.png" alt="" width="64" height="64"><br>Tailscale</a> | | <a href="https://play.google.com/store/apps/details?id=com.github.damontecres.wholphin"><img src="https://twu.io/icons/wholphin.png" alt="" width="64" height="64"><br>Wholphin</a> |
 | Apple TV | <a href="https://apps.apple.com/us/app/tailscale/id1470499037"><img src="https://twu.io/icons/tailscale.png" alt="" width="64" height="64"><br>Tailscale</a> | | <a href="https://apps.apple.com/us/app/neptune-media-player/id6756797773"><img src="https://twu.io/icons/neptune.png" alt="" width="64" height="64"><br>Neptune</a> <a href="https://apps.apple.com/us/app/zuno-media-player/id6759619793"><img src="https://twu.io/icons/zuno.png" alt="" width="64" height="64"><br>Zuno</a> |
 | Mac | <a href="https://apps.apple.com/us/app/tailscale/id1475387142"><img src="https://twu.io/icons/tailscale.png" alt="" width="64" height="64"><br>Tailscale</a> | In Tailscale's settings, turn on **Launch at login**, so it starts by itself when your Mac starts. | <a href="https://apps.apple.com/us/app/plezy/id6754315964"><img src="https://twu.io/icons/plezy.png" alt="" width="64" height="64"><br>Plezy</a><br>Or go to **[http://media.twu.io](http://media.twu.io)** in your browser. |
