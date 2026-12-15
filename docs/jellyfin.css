@@ -413,7 +413,6 @@ td a:has(> img) img,
   --fade-end: 0px;
   display: flex;
   flex-wrap: nowrap;
-  column-gap: 18px;
   overflow-x: auto;
   overflow-y: hidden;
   -webkit-overflow-scrolling: touch;
@@ -440,7 +439,7 @@ td a:has(> img) img,
 .device-tab {
   flex: none;
   white-space: nowrap;
-  padding: 8px 0;
+  padding: 8px 12px;
   border: none;
   border-bottom: 2px solid transparent;
   font: inherit;
