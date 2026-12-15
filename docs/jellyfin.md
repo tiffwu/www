@@ -29,8 +29,6 @@ On each device you want to watch on:
 4. When the app asks for a server address, type exactly **[http://media.twu.io](http://media.twu.io)**. Keep `http`, not `https`.
 5. Sign in with your Jellyfin username, and leave the password empty until you set one ([below](#set-your-jellyfin-password-optional)).
 
-Important: Tailscale has to be on for anything to work. If nothing loads, open Tailscale and turn it on.
-
 | Device | Tailscale app | Keeping Tailscale on | Streaming app |
 |---|---|---|---|
 | iPhone/iPad | <a href="https://apps.apple.com/us/app/tailscale/id1470499037"><img src="https://twu.io/icons/tailscale.png" alt="" width="64" height="64"><br>Tailscale</a> | In Tailscale's settings, turn on **VPN On Demand**. Tailscale then turns itself on whenever you need it. | <a href="https://apps.apple.com/us/app/zuno-media-player/id6759619793"><img src="https://twu.io/icons/zuno.png" alt="" width="64" height="64"><br>Zuno</a> <a href="https://apps.apple.com/us/app/streamyfin/id6593660679"><img src="https://twu.io/icons/streamyfin.png" alt="" width="64" height="64"><br>Streamyfin</a> |
