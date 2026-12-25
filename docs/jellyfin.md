@@ -7,27 +7,25 @@ title: Connecting to Tiff's Jellyfin media server
 
 # Connecting to Tiff's Jellyfin media server
 
-Jellyfin is like a private Netflix that runs on my computer at home. To watch on a device, you need two apps on it:
-- **Tailscale** gives your device a private, secure line to my computer. Without it, nothing loads.
-- A **streaming app** is where you browse and watch.
+A Jellyfin media server is like a private Netflix that runs on my computer at home.
 
-I'll send:
-- a **Tailscale invite** to your email
-- your **Jellyfin username** (no password to start)
+To watch on a device, you need two apps:
+- **Tailscale**: allows your device to connect to the media server
+- **Streaming app**: for watching media
 
 ## 1. Accept the Tailscale invite
 
-1. Make a free account at [tailscale.com](https://tailscale.com).
-2. Open the invite email and **accept** it, signed in with that account.
+1. Make a free account at [login.tailscale.com](https://login.tailscale.com). **Remember which login method you used.**
+2. I sent a Tailscale invite to your email. Open the invite and **accept** it.
 
 ## 2. Set up each device
 
-On each device you want to watch on:
-1. Install **Tailscale** (see the table below) and open it. Sign in with the same Tailscale account you used above.
+On each device:
+1. Install **Tailscale** (see the table below) and open it. **Sign in with the same login method you used above.**
 2. Turn Tailscale on. It should say **Connected**, and `t-mini` should be in its list of devices.
 3. Install the **streaming app** (see the table below).
-4. When the app asks for a server address, type exactly **[http://media.twu.io](http://media.twu.io)**. Keep `http`, not `https`.
-5. Sign in with your Jellyfin username, and leave the password empty until you set one ([below](#set-your-jellyfin-password-optional)).
+4. When the app asks for a server address, type exactly **[http://media.twu.io](http://media.twu.io)** (with `http`, not `https`).
+5. Sign in with your Jellyfin username and leave the password empty.
 
 | Device | Tailscale app | Keeping Tailscale on | Streaming app |
 |---|---|---|---|
@@ -40,26 +38,16 @@ On each device you want to watch on:
 
 ## 3. Request a movie or show
 
-If something isn't on the server yet, you can request it.
-
+If something isn't on the server yet, you can request it:
 1. Make sure Tailscale is on.
-2. Open **[http://requests.twu.io](http://requests.twu.io)** in a browser and sign in with your Jellyfin username and password.
+2. Open **[http://requests.twu.io](http://requests.twu.io)** in a browser and sign in with your Jellyfin username.
 3. Search for the title and click **Request**.
 
-## Set your Jellyfin password (optional)
-
-1. Make sure Tailscale is on.
-2. Open **[http://media.twu.io](http://media.twu.io)** in a browser. Enter your username and leave the password empty.
-3. Click your profile icon (top right), then **Profile**, then **Password**.
-4. Leave "Current password" empty, enter the new password twice, and click **Save**.
-
-I can reset your password if you forget it.
+Requests are approved automatically and download will begin immediately. You'll get an email when it's ready to stream.
 
 ## If something doesn't work
 
 - **Nothing loads:** Tailscale is probably off. Open Tailscale and turn it on, then quit and reopen the streaming app.
-- **Playback stutters:** Tell me which title and which device.
 - **Subtitle problems:** Tell me the episode and the timestamp.
-- **Low video quality:** Tell me which show and I can grab a higher-quality version.
 
-Stuck on anything else? Just text me.
+Stuck on anything else? Just text me!
