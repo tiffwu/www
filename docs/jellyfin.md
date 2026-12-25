@@ -39,7 +39,7 @@ On each device:
 ## 3. Request a movie or show
 
 1. Make sure Tailscale is on.
-2. Open **[http://requests.twu.io](http://requests.twu.io)** in a browser and sign in with your Jellyfin username.
+2. Open **[http://requests.twu.io](http://requests.twu.io)** (`http`, not `https`) in a browser and sign in with your Jellyfin username.
 3. Search for the title and click **Request**.
 
 You'll get an email when it's ready to stream.
