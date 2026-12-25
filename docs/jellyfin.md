@@ -10,12 +10,12 @@ title: Connecting to Tiff's Jellyfin media server
 A Jellyfin media server is like a private Netflix that runs on my computer at home.
 
 To watch on a device, you need two apps:
-- **Tailscale**: allows your device to connect to the media server
+- **Tailscale**: allows your device to connect to my computer
 - **Streaming app**: for watching media
 
 ## 1. Accept the Tailscale invite
 
-1. Make a free account at [login.tailscale.com](https://login.tailscale.com). **Remember which login method you used.**
+1. Make a free account at **[login.tailscale.com](https://login.tailscale.com)**. **Remember which login method you used.**
 2. I sent a Tailscale invite to your email. Open the invite and **accept** it.
 
 ## 2. Set up each device
@@ -43,9 +43,9 @@ If something isn't on the server yet, you can request it:
 2. Open **[http://requests.twu.io](http://requests.twu.io)** in a browser and sign in with your Jellyfin username.
 3. Search for the title and click **Request**.
 
-Requests are approved automatically and download will begin immediately. You'll get an email when it's ready to stream.
+Requests are approved automatically and the download will begin immediately. You'll get an email when it's ready to stream.
 
-## If something doesn't work
+## Troubleshooting
 
 - **Nothing loads:** Tailscale is probably off. Open Tailscale and turn it on, then quit and reopen the streaming app.
 - **Subtitle problems:** Tell me the episode and the timestamp.
